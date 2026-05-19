@@ -1,0 +1,10 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "installCommand": "npm install",
+  "env": {
+    "NEXT_PUBLIC_CONTRACT_ADDRESS": "@chess_arc_contract_address",
+    "NEXT_PUBLIC_USDC_ADDRESS": "@chess_arc_usdc_address"
+  }
+}
